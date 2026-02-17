@@ -1,0 +1,1 @@
+completely vibecoded slackbot to get member mismatches for a channel vs airtable column
