@@ -183,7 +183,7 @@ def run_sync_check(respond=None):
 
 
 # Slash command handler
-@app.command("/cf-flagship-sync-channel")
+@app.command("/sofia-sync-attendee-channel")
 def handle_sync_check(ack, respond, command):
     """Handle the /sync-check slash command."""
     # Acknowledge command request immediately
